@@ -7,15 +7,17 @@
       name="description"
       content="Web development coursework and submissions by Marc Andrei Sercena."
     />
-    <meta name="theme-color" content="#f6f7fb" />
+    <meta name="theme-color" content="#f8f9fc" />
     <title>Web Development Submissions — Marc Andrei</title>
     <link rel="icon" href="Logo.svg" type="image/svg+xml" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=DM+Serif+Display:ital@0;1&display=swap"
       rel="stylesheet"
     />
+
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -27,92 +29,128 @@
     <link href="style.css" rel="stylesheet" />
   </head>
   <body>
-    <nav class="navbar navbar-expand-lg site-nav fixed-top">
+    <header class="site-header">
       <div class="container">
-        <a
-          class="navbar-brand nav-logo"
-          href="#home"
-          aria-label="Web submissions home"
+        <nav
+          class="navbar navbar-expand-lg site-nav"
+          aria-label="Primary navigation"
         >
-          <img src="Logo.svg" alt="Website logo" class="site-logo" />
-          <span class="brand-label">WEB SUBMISSIONS</span>
-        </a>
-        <button
-          class="navbar-toggler nav-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#portfolioNav"
-          aria-controls="portfolioNav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="portfolioNav">
-          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
-            <li class="nav-item">
-              <a class="nav-link nav-link-item" href="#home">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link nav-link-item" href="#submissions"
-                >Submissions</a
-              >
-            </li>
-            <li class="nav-item">
-              <a class="nav-link nav-link-item" href="#about"
-                >About this page</a
-              >
-            </li>
-            <li class="nav-item ms-lg-2">
-              <a
-                class="nav-link nav-repo-link"
-                href="https://mrcsrcna.github.io/"
-                ><i class="bi bi-github" aria-hidden="true"></i>My Website
-                Portfolio <i class="bi bi-arrow-up-right" aria-hidden="true"></i
-              ></a>
-            </li>
-            <li class="nav-item ms-lg-2">
+          <a
+            class="navbar-brand nav-logo"
+            href="#home"
+            aria-label="Web submissions home"
+          >
+            <img
+              src="Logo.svg"
+              alt="Marc Andrei logo"
+              class="site-logo"
+              width="622"
+              height="282"
+            />
+            <span class="brand-label">WEB SUBMISSIONS</span>
+          </a>
+
+          <div class="nav-controls d-flex align-items-center gap-2 d-lg-none">
+            <button
+              class="theme-toggle"
+              type="button"
+              data-theme-toggle
+              aria-label="Switch to dark theme"
+              title="Toggle light / dark theme"
+            >
+              <i class="bi bi-moon" data-theme-icon aria-hidden="true"></i>
+            </button>
+            <button
+              class="navbar-toggler nav-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#portfolioNav"
+              aria-controls="portfolioNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <i class="bi bi-list" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="collapse navbar-collapse" id="portfolioNav">
+            <ul class="navbar-nav mx-auto align-items-lg-center nav-pill-list">
+              <li class="nav-item">
+                <a class="nav-link nav-link-item active" href="#home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-link-item" href="#submissions"
+                  >Submissions</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-link-item" href="#about">About</a>
+              </li>
+            </ul>
+
+            <div class="nav-actions d-flex align-items-center gap-2">
               <button
-                class="theme-toggle"
+                class="theme-toggle d-none d-lg-inline-flex"
                 id="themeToggle"
                 type="button"
+                data-theme-toggle
                 aria-label="Switch to dark theme"
                 title="Toggle light / dark theme"
               >
-                <i class="bi bi-moon" id="themeIcon" aria-hidden="true"></i>
+                <i
+                  class="bi bi-moon"
+                  id="themeIcon"
+                  data-theme-icon
+                  aria-hidden="true"
+                ></i>
               </button>
-            </li>
-          </ul>
-        </div>
+              <a
+                class="nav-cta"
+                href="https://mrcsrcna.github.io/"
+              >
+                <i class="bi bi-grid" aria-hidden="true"></i>
+                Main Portfolio
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </nav>
       </div>
-    </nav>
+    </header>
 
     <main>
-      <section id="home" class="hero-section section-space">
+      <section id="home" class="hero-section">
         <div class="container">
-          <div class="row align-items-center gy-5">
+          <div class="row align-items-center gy-5 gx-lg-5">
             <div class="col-lg-8">
-              <p class="eyebrow">
-                <span class="eyebrow-line"></span> BS INFORMATION TECHNOLOGY ·
-                COURSEWORK
-              </p>
+              <div class="hero-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>BS INFORMATION TECHNOLOGY · COURSEWORK</span>
+              </div>
+
               <h1 class="hero-title">
-                Learning by<br />building the <em>web.</em>
+                Learning by<br />
+                building the <em>web.</em>
               </h1>
+
               <p class="hero-description">
                 A dedicated collection of my web development submissions,
                 exercises, and projects. Each entry documents something I've
                 practiced and built along the way.
               </p>
+
               <div class="d-flex flex-wrap gap-3 hero-actions">
-                <a href="#submissions" class="button button-dark"
-                  >Browse submissions <i class="bi bi-arrow-down-right"></i
-                ></a>
-                <a href="#about" class="button button-outline"
-                  >About this page <i class="bi bi-arrow-up-right"></i
-                ></a>
+                <a href="#submissions" class="button button-primary">
+                  Browse submissions
+                  <i class="bi bi-arrow-down-right" aria-hidden="true"></i>
+                </a>
+                <a href="#about" class="button button-outline">
+                  About this page
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                </a>
               </div>
             </div>
+
             <div class="col-lg-4">
               <aside class="intro-note">
                 <span class="note-number">COLLECTION / 01</span>
@@ -121,23 +159,28 @@
                   through code.
                 </p>
                 <div class="note-bottom">
-                  <span>WEB DEVELOPMENT</span><i class="bi bi-code-slash"></i>
+                  <span>WEB DEVELOPMENT</span>
+                  <span class="note-icon-pill">
+                    <i class="bi bi-code-slash" aria-hidden="true"></i>
+                  </span>
                 </div>
               </aside>
             </div>
           </div>
+
           <div class="hero-bottom">
             <span>SUBMISSIONS · <span id="currentYear">2026</span></span>
-            <a href="#submissions"
-              >SCROLL TO EXPLORE <i class="bi bi-arrow-down"></i
-            ></a>
+            <a href="#submissions" class="scroll-cue">
+              SCROLL TO EXPLORE
+              <i class="bi bi-arrow-down" aria-hidden="true"></i>
+            </a>
           </div>
         </div>
       </section>
 
       <section id="submissions" class="section-space section-paper">
         <div class="container">
-          <div class="section-heading row align-items-end gy-3">
+          <div class="section-heading row align-items-end gy-3 reveal">
             <div class="col-lg-7">
               <p class="eyebrow">01 — COURSEWORK ARCHIVE</p>
               <h2 class="section-title">
@@ -146,22 +189,35 @@
             </div>
             <div class="col-lg-5">
               <p class="section-intro">
-                Browse assignments by topic, open a live page when available, or
-                view the source code in its repository.
+                Browse assignments by topic, scan or open a live demo, or
+                inspect the source code on GitHub.
               </p>
             </div>
           </div>
 
-          <div class="submission-tools">
-            <label class="search-box" for="submissionSearch">
-              <i class="bi bi-search" aria-hidden="true"></i>
-              <input
-                id="submissionSearch"
-                type="search"
-                placeholder="Search submissions..."
-                autocomplete="off"
-              />
-            </label>
+          <div class="submission-tools reveal">
+            <div class="submission-tools-left">
+              <label class="search-box" for="submissionSearch">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <input
+                  id="submissionSearch"
+                  type="search"
+                  placeholder="Search submissions..."
+                  autocomplete="off"
+                />
+              </label>
+
+              <label class="sort-box" for="submissionSort">
+                <i class="bi bi-arrow-down-up" aria-hidden="true"></i>
+                <span class="visually-hidden">Sort submissions</span>
+                <select id="submissionSort" aria-label="Sort submissions">
+                  <option value="asc">Order: 01 → 04</option>
+                  <option value="desc">Newest: 04 → 01</option>
+                  <option value="title">Title: A → Z</option>
+                </select>
+              </label>
+            </div>
+
             <div
               class="filter-list"
               role="group"
@@ -173,7 +229,7 @@
                 data-filter="all"
                 aria-pressed="true"
               >
-                All work
+                All work <span class="filter-count" data-count-for="all">4</span>
               </button>
               <button
                 class="filter-button"
@@ -182,6 +238,7 @@
                 aria-pressed="false"
               >
                 HTML &amp; CSS
+                <span class="filter-count" data-count-for="html-css">3</span>
               </button>
               <button
                 class="filter-button"
@@ -190,6 +247,7 @@
                 aria-pressed="false"
               >
                 JavaScript
+                <span class="filter-count" data-count-for="javascript">2</span>
               </button>
               <button
                 class="filter-button"
@@ -198,33 +256,34 @@
                 aria-pressed="false"
               >
                 Bootstrap
+                <span class="filter-count" data-count-for="bootstrap">3</span>
               </button>
             </div>
           </div>
 
-          <div class="row row-cols-1 row-cols-md-2 g-4" id="submissionGrid">
+          <div class="row row-cols-1 row-cols-md-2 g-4 reveal" id="submissionGrid">
             <!-- Submission 01 -->
             <div
               class="col submission-item"
-              data-category="html-css"
-              data-search="submission 01 html css bento grid layout"
+              data-order="1"
+              data-title="Bento Grid Layout"
+              data-category="html-css bootstrap"
+              data-search="submission 01 html css bootstrap bento grid layout"
             >
               <article class="project-card">
                 <div class="project-visual visual-one">
                   <img
                     src="Bento-A1.png"
-                    alt="Screenshot of Submission 01"
+                    alt="Screenshot of Bento Grid Layout submission"
                     class="project-screenshot"
                     loading="lazy"
                   />
-                  <span class="visual-symbol">&lt;/&gt;</span>
                   <span class="project-image-label">SUBMISSION 01</span>
-                  <span class="visual-caption">HTML + CSS</span>
                 </div>
                 <div class="project-content">
                   <div class="project-body">
                     <div class="project-info">
-                      <p class="project-meta">HTML · CSS · BOOTSTRAP</p>
+                      <p class="project-meta">RESPONSIVE LAYOUT · GALLERY</p>
                       <h3>Bento Grid Layout</h3>
                       <p class="project-description">
                         A responsive bento-style photo gallery built with
@@ -253,22 +312,26 @@
                     </a>
                   </div>
                   <div class="project-footer">
-                    <span>HTML · CSS · BOOTSTRAP</span>
+                    <span class="project-stack">HTML · CSS · BOOTSTRAP</span>
                     <div class="project-actions">
                       <a
                         href="https://mrcsrcna.github.io/WebDev/Bento%20-%20A1/bento.html"
-                        class="project-link"
+                        class="project-link project-link-primary"
                         target="_blank"
                         rel="noopener noreferrer"
-                        >Live demo <i class="bi bi-box-arrow-up-right"></i
-                      ></a>
+                      >
+                        Live demo
+                        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                      </a>
                       <a
                         href="https://github.com/mrcsrcna/WebDev/tree/main/Bento%20-%20A1"
                         class="project-link"
                         target="_blank"
                         rel="noopener noreferrer"
-                        >Source <i class="bi bi-github"></i
-                      ></a>
+                      >
+                        Source
+                        <i class="bi bi-github" aria-hidden="true"></i>
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -278,27 +341,25 @@
             <!-- Submission 02 -->
             <div
               class="col submission-item"
-              data-category="javascript"
-              data-search="submission 02 json javascript bootstrap gridline f1 2026 showcase drivers"
+              data-order="2"
+              data-title="JSON Project"
+              data-category="html-css javascript bootstrap"
+              data-search="submission 02 html css json javascript bootstrap gridline f1 2026 showcase drivers"
             >
               <article class="project-card">
                 <div class="project-visual visual-two">
                   <img
                     src="JSON-A2.png"
-                    alt="Screenshot of Submission 02"
+                    alt="Screenshot of JSON Project submission"
                     class="project-screenshot"
                     loading="lazy"
                   />
-                  <span class="visual-symbol">{ }</span>
                   <span class="project-image-label">SUBMISSION 02</span>
-                  <span class="visual-caption">JSON + JS</span>
                 </div>
                 <div class="project-content">
                   <div class="project-body">
                     <div class="project-info">
-                      <p class="project-meta">
-                        HTML · CSS · JAVASCRIPT · JSON · BOOTSTRAP
-                      </p>
+                      <p class="project-meta">INTERACTIVE DATASET · UI</p>
                       <h3>JSON Project</h3>
                       <p class="project-description">
                         GRIDLINE, an interactive F1 2026 driver showcase driven
@@ -327,22 +388,28 @@
                     </a>
                   </div>
                   <div class="project-footer">
-                    <span>HTML · CSS · JAVASCRIPT · JSON · BOOTSTRAP</span>
+                    <span class="project-stack"
+                      >HTML · CSS · JS · JSON · BOOTSTRAP</span
+                    >
                     <div class="project-actions">
                       <a
                         href="https://mrcsrcna.github.io/WebDev/JSON%20-%20A2/index.html"
-                        class="project-link"
+                        class="project-link project-link-primary"
                         target="_blank"
                         rel="noopener noreferrer"
-                        >Live demo <i class="bi bi-box-arrow-up-right"></i
-                      ></a>
+                      >
+                        Live demo
+                        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                      </a>
                       <a
                         href="https://github.com/mrcsrcna/WebDev/tree/main/JSON%20-%20A2"
                         class="project-link"
                         target="_blank"
                         rel="noopener noreferrer"
-                        >Source <i class="bi bi-github"></i
-                      ></a>
+                      >
+                        Source
+                        <i class="bi bi-github" aria-hidden="true"></i>
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -352,30 +419,25 @@
             <!-- Submission 03 -->
             <div
               class="col submission-item"
-              data-category="javascript"
-              data-search="submission 03 api midterms javascript json bootstrap jolpica f1 circuits"
+              data-order="3"
+              data-title="API Midterms"
+              data-category="html-css javascript bootstrap"
+              data-search="submission 03 html css api midterms javascript json bootstrap jolpica f1 circuits"
             >
               <article class="project-card">
                 <div class="project-visual visual-three">
                   <img
                     src="API-A3.png"
-                    alt="Screenshot of Submission 03"
+                    alt="Screenshot of API Midterms submission"
                     class="project-screenshot"
                     loading="lazy"
                   />
-                  <span class="visual-symbol"
-                    ><i class="bi bi-braces-asterisk"></i
-                  ></span>
                   <span class="project-image-label">SUBMISSION 03</span>
-                  <span class="visual-caption">REST API + JS</span>
                 </div>
                 <div class="project-content">
                   <div class="project-body">
                     <div class="project-info">
-                      <p class="project-meta">
-                        HTML · CSS · JAVASCRIPT · JSON · BOOTSTRAP · JOLPICA F1
-                        API
-                      </p>
+                      <p class="project-meta">REST API INTEGRATION · WEB APP</p>
                       <h3>API Midterms</h3>
                       <p class="project-description">
                         Full GRIDLINE F1 web app integrating the Jolpica F1 API
@@ -404,25 +466,28 @@
                     </a>
                   </div>
                   <div class="project-footer">
-                    <span
-                      >HTML · CSS · JAVASCRIPT · JSON · BOOTSTRAP · JOLPICA F1
-                      API</span
+                    <span class="project-stack"
+                      >HTML · CSS · JS · JSON · BOOTSTRAP · JOLPICA API</span
                     >
                     <div class="project-actions">
                       <a
                         href="https://mrcsrcna.github.io/WebDev/API%20-%20MIDTERMS/"
-                        class="project-link"
+                        class="project-link project-link-primary"
                         target="_blank"
                         rel="noopener noreferrer"
-                        >Live demo <i class="bi bi-box-arrow-up-right"></i
-                      ></a>
+                      >
+                        Live demo
+                        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                      </a>
                       <a
                         href="https://github.com/mrcsrcna/WebDev/tree/main/API%20-%20MIDTERMS"
                         class="project-link"
                         target="_blank"
                         rel="noopener noreferrer"
-                        >Source <i class="bi bi-github"></i
-                      ></a>
+                      >
+                        Source
+                        <i class="bi bi-github" aria-hidden="true"></i>
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -432,20 +497,16 @@
             <!-- Submission 04 -->
             <div
               class="col submission-item"
+              data-order="4"
+              data-title="Future Submission 04"
               data-category="upcoming"
               data-search="submission 04 upcoming coming soon future"
             >
-              <article class="project-card">
+              <article class="project-card project-card-upcoming">
                 <div class="project-visual visual-four">
-                  <img
-                    src=""
-                    alt="Screenshot of Submission 04"
-                    class="project-screenshot"
-                    loading="lazy"
-                  />
-                  <span class="visual-symbol"
-                    ><i class="bi bi-hourglass-split"></i
-                  ></span>
+                  <span class="visual-symbol" aria-hidden="true">
+                    <i class="bi bi-hourglass-split"></i>
+                  </span>
                   <span class="project-image-label">SUBMISSION 04</span>
                   <span class="visual-caption">COMING SOON</span>
                 </div>
@@ -471,18 +532,20 @@
                     </div>
                   </div>
                   <div class="project-footer">
-                    <span>TECH STACK TBA</span>
+                    <span class="project-stack">TECH STACK TBA</span>
                     <div class="project-actions">
-                      <a href="#" class="project-link" data-placeholder-link
-                        >Live demo <i class="bi bi-box-arrow-up-right"></i
-                      ></a>
+                      <span class="project-link project-link-disabled" aria-disabled="true">
+                        Demo TBA
+                      </span>
                       <a
                         href="https://github.com/mrcsrcna"
                         class="project-link"
                         target="_blank"
                         rel="noopener noreferrer"
-                        >Source <i class="bi bi-github"></i
-                      ></a>
+                      >
+                        GitHub
+                        <i class="bi bi-github" aria-hidden="true"></i>
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -490,15 +553,20 @@
             </div>
           </div>
 
-          <p class="empty-state d-none" id="emptyState">
-            No submissions match your search. Try another keyword or category.
-          </p>
+          <div class="empty-state d-none" id="emptyState">
+            <p>
+              No submissions match your search. Try another keyword or category.
+            </p>
+            <button type="button" class="button button-outline" id="resetFilters">
+              Show all submissions
+            </button>
+          </div>
         </div>
       </section>
 
-      <section id="about" class="section-space">
+      <section id="about" class="section-space section-dark">
         <div class="container">
-          <div class="row gy-4 align-items-end">
+          <div class="row gy-4 align-items-end reveal">
             <div class="col-lg-8">
               <p class="eyebrow">02 — ABOUT THIS PAGE</p>
               <h2 class="contact-title">
@@ -516,18 +584,21 @@
                 class="button button-light"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Explore repositories <i class="bi bi-arrow-up-right"></i
-              ></a>
+              >
+                Explore repositories
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              </a>
             </div>
           </div>
-          <div class="contact-details row g-3">
+
+          <div class="contact-details row g-3 reveal">
             <div class="col-md-4">
-              <span class="contact-label">OWNER</span
-              ><span>Marc Andrei Sercena</span>
+              <span class="contact-label">OWNER</span>
+              <span>Marc Andrei Sercena</span>
             </div>
             <div class="col-md-4">
-              <span class="contact-label">GITHUB</span
-              ><a
+              <span class="contact-label">GITHUB</span>
+              <a
                 href="https://github.com/mrcsrcna"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -535,8 +606,8 @@
               >
             </div>
             <div class="col-md-4">
-              <span class="contact-label">BUILT WITH</span
-              ><span>HTML · CSS · JavaScript · Bootstrap</span>
+              <span class="contact-label">BUILT WITH</span>
+              <span>HTML · CSS · JavaScript · Bootstrap</span>
             </div>
           </div>
         </div>
@@ -545,16 +616,20 @@
 
     <footer class="site-footer">
       <div
-        class="container d-flex flex-column flex-md-row justify-content-between gap-2"
+        class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2"
       >
-        <span class="footer-brand"
-          ><img src="Logo.svg" alt="" class="footer-logo" /> ©
-          <span id="footerYear">2026</span> Marc Andrei Sercena</span
-        >
-        <span
-          >Web Development Submissions · Built with HTML, CSS &amp;
-          JavaScript</span
-        >
+        <span class="footer-brand">
+          <img
+            src="Logo.svg"
+            alt=""
+            class="footer-logo"
+            aria-hidden="true"
+          />
+          © <span id="footerYear">2026</span> Marc Andrei Sercena
+        </span>
+        <span>
+          Web Development Submissions · Built with HTML, CSS &amp; JavaScript
+        </span>
       </div>
     </footer>
 
